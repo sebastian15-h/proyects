@@ -51,4 +51,7 @@ La aplicación cuenta con un sistema de pestañas (tabs) para gestionar distinta
 - `customtkinter` para una UI moderna
 - `ttk` para gestión de pestañas
 
+  ## instalar en la terminal
+  pip install customtkinter
+
 
